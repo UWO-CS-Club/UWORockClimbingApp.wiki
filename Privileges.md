@@ -1,4 +1,3 @@
-# Privileges
 ## Admin
 - Add, update, and archive routes
 - Routes:
